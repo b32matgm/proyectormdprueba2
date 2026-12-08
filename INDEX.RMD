@@ -1,0 +1,16 @@
+---
+title: "02_primer.rmd"
+author: "MMG"
+date: "2026-12-07"
+output: html_document
+---
+
+
+HOLA ESTOY EDITANDO 
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+EDITO Y EDITO 
+VUELVO A EDITAR 
